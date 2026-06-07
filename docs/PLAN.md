@@ -1,4 +1,4 @@
-# Project Management MVP - Development Plan
+# Project Management Kanvan MVP - Development Plan
 
 ## Part 1: Planning Phase
 
